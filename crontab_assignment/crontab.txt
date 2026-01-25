@@ -1,0 +1,2 @@
+# This line saves the date to txt.txt at the first minute of every hour on Sundays
+1 * * * 0 date >> txt.txt
